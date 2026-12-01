@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Player</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Add New Player</h1>
+        <p>NBA Atlantic Division | 2025-2026 Season</p>
+    </header>
+
+    <main class="container">
+
+        <section class="statistics">
+
+            <h2>Player Information</h2>
+
+            <form method="POST" class="player-form">
+
+                <label>First Name</label>
+                <input type="text" name="first_name"
+                       maxlength="50" required>
+
+                <label>Last Name</label>
+                <input type="text" name="last_name"
+                       maxlength="50" required>
+
+                <label>Team</label>
+                <select name="team_id" required>
+                    {% for team in teams %}
+                    <option value="{{ team.team_id }}">
+                        {{ team.team_name }}
+                    </option>
+                    {% endfor %}
+                </select>
+
+                <label>Games Played</label>
+                <input type="number" name="games_played"
+                       min="0" max="82" required>
+
+                <label>Points Per Game</label>
+                <input type="number" name="points_per_game"
+                       min="0" max="9999.9" step="0.1" required>
+
+                <label>Rebounds Per Game</label>
+                <input type="number" name="rebounds_per_game"
+                       min="0" max="9999.9" step="0.1" required>
+
+                <label>Assists Per Game</label>
+                <input type="number" name="assists_per_game"
+                       min="0" max="9999.9" step="0.1" required>
+
+                <label>Steals Per Game</label>
+                <input type="number" name="steals_per_game"
+                       min="0" max="9999.9" step="0.1" required>
+
+                <label>Blocks Per Game</label>
+                <input type="number" name="blocks_per_game"
+                       min="0" max="9999.9" step="0.1" required>
+
+                <button type="submit" class="btn">
+                    Save Player
+                </button>
+
+                <a href="/" class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
