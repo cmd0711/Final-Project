@@ -1,13 +1,15 @@
-# FInal-Project
-## NBA Atlantic Division Player Statistics Database
+# NBA Atlantic Division Player Statistics Database
 
 ## Project Overview
-This project is being developed as part of our CS 623 Database Management final project.
 
-The goal is to create a database and web application that allows NBA fans to search for players, view season averages, and compare player statistics across the five teams in the NBA Atlantic Division.
+This project was developed as part of the CS 623 Database Management final project at Pace University.
+
+The purpose of this project is to provide NBA fans with a database and web application where they can search for players, view season averages, and compare player statistics across the five teams in the NBA Atlantic Division.
+
+The application uses a MySQL relational database connected to a web interface developed with Python and Flask.
 
 ## NBA Teams
-The application will focus on the following teams:
+
 - Boston Celtics
 - Brooklyn Nets
 - New York Knicks
@@ -15,49 +17,60 @@ The application will focus on the following teams:
 - Toronto Raptors
 
 ## Project Objectives
-- Design a relational database using MySQL.
+
+- Design and implement a relational database using MySQL.
 - Create an Entity Relationship Diagram (ERD).
 - Normalize the database to Third Normal Form (3NF).
-- Store player information and season statistics.
-- Develop a web application using Python and Flask.
+- Store NBA player information and season statistics.
+- Develop a functional web application using Python and Flask.
 - Implement CRUD operations (Create, Read, Update, Delete).
-- Allow users to search, filter, and compare players.
+- Allow users to search, filter, and compare player statistics.
 
 ## Database Structure
-The database will contain five main tables:
 
-1. **Teams** – Stores NBA team information.
-2. **Players** – Stores player information.
-3. **Seasons** – Stores NBA season information.
-4. **Team_Rosters** – Connects players to teams and seasons.
-5. **Player_Stats** – Stores player season averages.
+The database contains five related tables:
 
-## Technologies
-- **MySQL** – Database management
-- **MySQL Workbench** – Database design and development
-- **Python** – Backend programming
-- **Flask** – Web application framework
-- **HTML/CSS** – User interface
-- **GitHub** – Version control and team collaboration
+| Table | Description |
+|---|---|
+| teams | Stores NBA team information. |
+| players | Stores individual player information. |
+| seasons | Stores NBA season information. |
+| team_rosters | Connects players to teams and seasons. |
+| player_stats | Stores individual player season statistics. |
 
-## Project Status
-**In Development**
+The database contains five NBA teams, 93 player records, and two season records. The player statistics currently available in the application are for the 2025–2026 NBA season.
 
-The project is currently in the database planning and design stage.
+## Database Normalization
 
-## Course Information
-**Course:** CS 623 – Database Management
+The database was designed using Third Normal Form (3NF) to reduce data redundancy and improve data consistency.
 
-**Project Type:** Group Final Project
+Player information, team information, season information, and statistics are stored in separate tables. Primary keys and foreign keys are used to establish relationships between the tables and maintain referential integrity.
 
-## Team Members
-- [Team Member 1]
-- [Team Member 2]
-- [Team Member 3]
+The team_rosters table connects players to their respective teams and seasons without repeating unnecessary information.
 
-## Future Development
-- Complete the database schema and ERD.
-- Implement the MySQL database.
-- Add NBA player statistics.
-- Develop the Flask web application.
-- Test CRUD operations and player comparisons.
+## Application Features
+
+- View NBA player statistics.
+- Search for players by name.
+- Filter players by team.
+- View points, rebounds, assists, steals, and blocks per game.
+- Add new players and their statistics.
+- Update existing player statistics.
+- Delete player records.
+- Validate user input before saving information.
+
+## CRUD Operations
+
+| Operation | Functionality |
+|---|---|
+| Create | Add a new player and season statistics. |
+| Read | Display and search existing player records. |
+| Update | Modify existing player statistics. |
+| Delete | Remove a player's statistics and associated roster record. |
+
+## Technologies Used
+
+- **MySQL:** Relational database management.
+- **MySQL Workbench:** Database design, development, and ERD creation.
+- **Python:** Backend programming.
+- **Fl
