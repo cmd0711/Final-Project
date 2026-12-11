@@ -73,4 +73,4 @@ The team_rosters table connects players to their respective teams and seasons wi
 - **MySQL:** Relational database management.
 - **MySQL Workbench:** Database design, development, and ERD creation.
 - **Python:** Backend programming.
-- **Flask
+- **Flask**
