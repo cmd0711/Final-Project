@@ -1,5 +1,7 @@
 # NBA Atlantic Division Player Statistics Database
 
+[Windows setup](SETUP.md) · [Manual test results](TESTING.md)
+
 ## Project Overview
 
 This project was developed as part of the CS 623 Database Management final project at Pace University.
