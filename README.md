@@ -80,4 +80,4 @@ The team_rosters table connects players to their respective teams and seasons wi
 
 ## AI Usage Disclosure
 
-AI assistance was used in the following areas:
+AI assistance was used to help fix bugs with the web application code.
