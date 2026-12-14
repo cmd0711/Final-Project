@@ -72,7 +72,12 @@ The team_rosters table connects players to their respective teams and seasons wi
 
 ## Technologies Used
 
-- **MySQL:** Relational database management.
+- **MySQL:** Relational database management system.
 - **MySQL Workbench:** Database design, development, and ERD creation.
 - **Python:** Backend programming.
-- **Flask**
+- **Flask:** Web application framework.
+
+
+## AI Usage Disclosure
+
+AI assistance was used in the following areas:
