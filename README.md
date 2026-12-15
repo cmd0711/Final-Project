@@ -10,6 +10,20 @@ The purpose of this project is to provide NBA fans with a database and web appli
 
 The application uses a MySQL relational database connected to a web interface developed with Python and Flask.
 
+## Course Information
+
+- **University:** Pace University
+- **Course:** CS 623 – Database Management
+- **Project Type:** Group Final Project
+
+## Team Members
+
+- Carlos Melenciano
+- Donovan Lane
+- Jonathan Fernandez
+- Najee Mozie
+- Kim Beomgwan
+
 ## NBA Teams
 
 - Boston Celtics
